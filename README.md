@@ -33,6 +33,17 @@
 | [silence-trim](docs/silence-trim.md) | قص السكتات | Cuts long pauses |
 | [vertical-reframe](docs/vertical-reframe.md) | تحويل الفيديو لعمودي | Reframes video to vertical |
 | [caption-burn](docs/caption-burn.md) | طبع الترجمة عالفيديو | Burns subtitles into video |
+| [hook-check](docs/hook-check.md) | فحص بداية الفيديو | Checks the opening seconds |
+| [thumbnail-frames](docs/thumbnail-frames.md) | لقطات للصورة المصغرة | Picks thumbnail candidates |
+| [publish-bundle](docs/publish-bundle.md) | تجميع ملفات النشر | Bundles publish files |
+
+## Workflows / سير العمل
+
+| Workflow | شو بيعمل | What it does |
+|---|---|---|
+| [talk-to-short](docs/workflow-talk-to-short.md) | من فيديو حكي لشورت جاهز | Talking video to reviewed short |
+| [release-preflight](docs/workflow-release-preflight.md) | فحص ما قبل نشر المحتوى | Content pre-publish check |
+| [project-handover](docs/workflow-project-handover.md) | فحص قبل تسليم المشروع | Project handover check |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
