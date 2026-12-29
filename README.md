@@ -15,6 +15,9 @@
 | [env-example-guard](docs/env-example-guard.md) | فحص ملفات الإعداد والأسرار | Checks env example files |
 | [md-link-check](docs/md-link-check.md) | فحص الروابط المكسورة | Finds broken Markdown links |
 | [contact-dedupe](docs/contact-dedupe.md) | كشف جهات الاتصال المكررة | Finds duplicate contacts |
+| [json-diff-safe](docs/json-diff-safe.md) | مقارنة JSON بدون كشف القيم | Compares JSON without showing values |
+| [ics-check](docs/ics-check.md) | فحص ملف دعوة التقويم | Checks calendar invite files |
+| [html-prepublish](docs/html-prepublish.md) | فحص صفحة قبل النشر | Checks a web page before publishing |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
