@@ -45,6 +45,9 @@
 | [srt-find](docs/srt-find.md) | إيجاد المقاطع من الترجمة | Finds clip moments in subtitles |
 | [srt-slice](docs/srt-slice.md) | ترجمة لكل مقطع | Subtitles per clip |
 | [scene-sheet](docs/scene-sheet.md) | صفحات لقطات مع التوقيت | Timestamped contact sheets |
+| [speed-fit](docs/speed-fit.md) | تسريع خفيف ليفوت بالمدة | Fits video into a time limit |
+| [region-blur](docs/region-blur.md) | تغبيش معلومات بالفيديو | Hides areas in video |
+| [photo-narration](docs/photo-narration.md) | فيديو من صور وصوت | Video from photos and voice |
 
 ## Workflows / سير العمل
 
