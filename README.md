@@ -51,6 +51,9 @@
 | [bilingual-subs](docs/bilingual-subs.md) | ترجمة بلغتين | Two-language subtitles |
 | [audio-denoise](docs/audio-denoise.md) | تخفيف ضجة الصوت | Reduces background noise |
 | [chapter-maker](docs/chapter-maker.md) | فصول الفيديو | Makes video chapters |
+| [title-card](docs/title-card.md) | بطاقة عنوان | Makes a title card |
+| [exposure-check](docs/exposure-check.md) | فحص إضاءة الفيديو | Flags dark or washed-out video |
+| [audio-offset](docs/audio-offset.md) | تزبيط توقيت الصوت مع الصورة | Fixes audio sync offset |
 
 ## Workflows / سير العمل
 
