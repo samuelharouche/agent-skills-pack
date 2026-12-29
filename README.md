@@ -54,6 +54,9 @@
 | [title-card](docs/title-card.md) | بطاقة عنوان | Makes a title card |
 | [exposure-check](docs/exposure-check.md) | فحص إضاءة الفيديو | Flags dark or washed-out video |
 | [audio-offset](docs/audio-offset.md) | تزبيط توقيت الصوت مع الصورة | Fixes audio sync offset |
+| [thumbnail-text](docs/thumbnail-text.md) | عنوان على الصورة المصغرة | Adds a headline to a thumbnail |
+| [srt-split](docs/srt-split.md) | تقسيم الترجمة الطويلة | Splits long subtitles |
+| [stack-videos](docs/stack-videos.md) | فيديوهين فوق بعض | Stacks two videos |
 
 ## Workflows / سير العمل
 
