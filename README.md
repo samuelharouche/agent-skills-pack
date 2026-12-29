@@ -30,6 +30,9 @@
 | [srt-draft](docs/srt-draft.md) | مسودة ترجمة من النص | Drafts subtitles from a script |
 | [loudness-fix](docs/loudness-fix.md) | ظبط مستوى الصوت | Fixes video loudness |
 | [safe-zone-preview](docs/safe-zone-preview.md) | معاينة المناطق المغطاة | Previews covered screen areas |
+| [silence-trim](docs/silence-trim.md) | قص السكتات | Cuts long pauses |
+| [vertical-reframe](docs/vertical-reframe.md) | تحويل الفيديو لعمودي | Reframes video to vertical |
+| [caption-burn](docs/caption-burn.md) | طبع الترجمة عالفيديو | Burns subtitles into video |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
