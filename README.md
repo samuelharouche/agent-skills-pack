@@ -27,6 +27,9 @@
 | [narration-timing-check](docs/narration-timing-check.md) | تقدير مدة التعليق الصوتي | Estimates narration length |
 | [thumbnail-check](docs/thumbnail-check.md) | فحص الصورة المصغّرة | Checks video thumbnails |
 | [action-items-check](docs/action-items-check.md) | متابعة مهام الاجتماعات | Checks meeting action items |
+| [srt-draft](docs/srt-draft.md) | مسودة ترجمة من النص | Drafts subtitles from a script |
+| [loudness-fix](docs/loudness-fix.md) | ظبط مستوى الصوت | Fixes video loudness |
+| [safe-zone-preview](docs/safe-zone-preview.md) | معاينة المناطق المغطاة | Previews covered screen areas |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
