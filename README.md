@@ -36,6 +36,9 @@
 | [hook-check](docs/hook-check.md) | فحص بداية الفيديو | Checks the opening seconds |
 | [thumbnail-frames](docs/thumbnail-frames.md) | لقطات للصورة المصغرة | Picks thumbnail candidates |
 | [publish-bundle](docs/publish-bundle.md) | تجميع ملفات النشر | Bundles publish files |
+| [voiceover-mix](docs/voiceover-mix.md) | موسيقى تحت الصوت | Mixes music under voice |
+| [clip-cutter](docs/clip-cutter.md) | قص مقاطع من فيديو طويل | Cuts clips from long video |
+| [size-fit](docs/size-fit.md) | تصغير حجم الفيديو | Fits video under a size limit |
 
 ## Workflows / سير العمل
 
