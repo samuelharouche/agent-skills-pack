@@ -60,6 +60,9 @@
 | [mute-sections](docs/mute-sections.md) | إخفاء أجزاء من الصوت | Mutes or bleeps sound |
 | [file-integrity](docs/file-integrity.md) | فحص سلامة الملف | Checks a file is not damaged |
 | [render-diff](docs/render-diff.md) | مقارنة نسختين فيديو | Compares two renders |
+| [metadata-strip](docs/metadata-strip.md) | مسح المعلومات المخفية | Removes hidden file tags |
+| [srt-transcript](docs/srt-transcript.md) | نص من الترجمة | Transcript from subtitles |
+| [media-inventory](docs/media-inventory.md) | لائحة ملفات الميديا | Lists media files |
 
 ## Workflows / سير العمل
 
