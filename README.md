@@ -39,6 +39,9 @@
 | [voiceover-mix](docs/voiceover-mix.md) | موسيقى تحت الصوت | Mixes music under voice |
 | [clip-cutter](docs/clip-cutter.md) | قص مقاطع من فيديو طويل | Cuts clips from long video |
 | [size-fit](docs/size-fit.md) | تصغير حجم الفيديو | Fits video under a size limit |
+| [logo-overlay](docs/logo-overlay.md) | حط اللوغو على الفيديو | Adds a logo to video |
+| [clip-join](docs/clip-join.md) | دمج المقدمة والفيديو والنهاية | Joins intro, video and outro |
+| [srt-retime](docs/srt-retime.md) | تعديل توقيت الترجمة | Retimes subtitles |
 
 ## Workflows / سير العمل
 
