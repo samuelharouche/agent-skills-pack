@@ -42,6 +42,9 @@
 | [logo-overlay](docs/logo-overlay.md) | حط اللوغو على الفيديو | Adds a logo to video |
 | [clip-join](docs/clip-join.md) | دمج المقدمة والفيديو والنهاية | Joins intro, video and outro |
 | [srt-retime](docs/srt-retime.md) | تعديل توقيت الترجمة | Retimes subtitles |
+| [srt-find](docs/srt-find.md) | إيجاد المقاطع من الترجمة | Finds clip moments in subtitles |
+| [srt-slice](docs/srt-slice.md) | ترجمة لكل مقطع | Subtitles per clip |
+| [scene-sheet](docs/scene-sheet.md) | صفحات لقطات مع التوقيت | Timestamped contact sheets |
 
 ## Workflows / سير العمل
 
@@ -50,6 +53,7 @@
 | [talk-to-short](docs/workflow-talk-to-short.md) | من فيديو حكي لشورت جاهز | Talking video to reviewed short |
 | [release-preflight](docs/workflow-release-preflight.md) | فحص ما قبل نشر المحتوى | Content pre-publish check |
 | [project-handover](docs/workflow-project-handover.md) | فحص قبل تسليم المشروع | Project handover check |
+| [long-to-shorts](docs/workflow-long-to-shorts.md) | من فيديو طويل لشورتس | Long video to shorts |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
