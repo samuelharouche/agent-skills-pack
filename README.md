@@ -24,6 +24,9 @@
 | [youtube-metadata-check](docs/youtube-metadata-check.md) | فحص عناوين ووصف الفيديو | Checks video titles and descriptions |
 | [video-topic-dedupe](docs/video-topic-dedupe.md) | منع تكرار المواضيع | Stops repeated video topics |
 | [asset-license-ledger](docs/asset-license-ledger.md) | سجل رخص الصور والصوت | Tracks media licences |
+| [narration-timing-check](docs/narration-timing-check.md) | تقدير مدة التعليق الصوتي | Estimates narration length |
+| [thumbnail-check](docs/thumbnail-check.md) | فحص الصورة المصغّرة | Checks video thumbnails |
+| [action-items-check](docs/action-items-check.md) | متابعة مهام الاجتماعات | Checks meeting action items |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
