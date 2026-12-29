@@ -21,6 +21,9 @@
 | [csv-formula-guard](docs/csv-formula-guard.md) | حماية ملفات CSV من المعادلات | Guards CSV files against formulas |
 | [filename-portability](docs/filename-portability.md) | فحص أسماء الملفات | Checks file names across systems |
 | [invoice-math-check](docs/invoice-math-check.md) | تدقيق حساب الفاتورة | Recalculates invoices |
+| [youtube-metadata-check](docs/youtube-metadata-check.md) | فحص عناوين ووصف الفيديو | Checks video titles and descriptions |
+| [video-topic-dedupe](docs/video-topic-dedupe.md) | منع تكرار المواضيع | Stops repeated video topics |
+| [asset-license-ledger](docs/asset-license-ledger.md) | سجل رخص الصور والصوت | Tracks media licences |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
