@@ -9,6 +9,9 @@
 | [shorts-qa-gate](docs/shorts-qa-gate.md) | فحص الفيديو القصير قبل النشر | Checks a short video before publishing |
 | [idea-to-tickets](docs/idea-to-tickets.md) | من فكرة لمهام مرتبة ومثبتة | Idea to ordered, verified tickets |
 | [skill-shipcheck](docs/skill-shipcheck.md) | فحص السكيل قبل بيعه | Checks a skill before selling it |
+| [srt-caption-check](docs/srt-caption-check.md) | فحص ملف الترجمة | Checks subtitle files |
+| [payout-reconcile](docs/payout-reconcile.md) | مطابقة المبيعات مع الدفعات | Matches sales with payouts |
+| [claim-ledger](docs/claim-ledger.md) | ربط كل معلومة بمصدرها | Ties each claim to its source |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
