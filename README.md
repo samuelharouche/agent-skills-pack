@@ -12,6 +12,9 @@
 | [srt-caption-check](docs/srt-caption-check.md) | فحص ملف الترجمة | Checks subtitle files |
 | [payout-reconcile](docs/payout-reconcile.md) | مطابقة المبيعات مع الدفعات | Matches sales with payouts |
 | [claim-ledger](docs/claim-ledger.md) | ربط كل معلومة بمصدرها | Ties each claim to its source |
+| [env-example-guard](docs/env-example-guard.md) | فحص ملفات الإعداد والأسرار | Checks env example files |
+| [md-link-check](docs/md-link-check.md) | فحص الروابط المكسورة | Finds broken Markdown links |
+| [contact-dedupe](docs/contact-dedupe.md) | كشف جهات الاتصال المكررة | Finds duplicate contacts |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
