@@ -57,6 +57,9 @@
 | [thumbnail-text](docs/thumbnail-text.md) | عنوان على الصورة المصغرة | Adds a headline to a thumbnail |
 | [srt-split](docs/srt-split.md) | تقسيم الترجمة الطويلة | Splits long subtitles |
 | [stack-videos](docs/stack-videos.md) | فيديوهين فوق بعض | Stacks two videos |
+| [mute-sections](docs/mute-sections.md) | إخفاء أجزاء من الصوت | Mutes or bleeps sound |
+| [file-integrity](docs/file-integrity.md) | فحص سلامة الملف | Checks a file is not damaged |
+| [render-diff](docs/render-diff.md) | مقارنة نسختين فيديو | Compares two renders |
 
 ## Workflows / سير العمل
 
