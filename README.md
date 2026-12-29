@@ -1,2 +1,14 @@
-# agent-skills-pack
-سكيلز لوكلاء الذكاء الاصطناعي | Skills for AI agents
+# Agent Skills Pack
+
+**عربي:** سكيلز لوكلاء الذكاء الاصطناعي (صيغة SKILL.md). هذا الريبو فيه شرح كل سكيل ومهامه. ملفات السكيلز نفسها مش موجودة هون.
+
+**English:** Skills for AI agents, in the SKILL.md format. This repository describes each skill and its tasks. The skill files themselves are not included.
+
+| Skill | شو بيعمل | What it does |
+|---|---|---|
+| [shorts-qa-gate](docs/shorts-qa-gate.md) | فحص الفيديو القصير قبل النشر | Checks a short video before publishing |
+| [idea-to-tickets](docs/idea-to-tickets.md) | من فكرة لمهام مرتبة ومثبتة | Idea to ordered, verified tickets |
+| [skill-shipcheck](docs/skill-shipcheck.md) | فحص السكيل قبل بيعه | Checks a skill before selling it |
+
+## Rights / الحقوق
+[Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
