@@ -63,6 +63,9 @@
 | [metadata-strip](docs/metadata-strip.md) | مسح المعلومات المخفية | Removes hidden file tags |
 | [srt-transcript](docs/srt-transcript.md) | نص من الترجمة | Transcript from subtitles |
 | [media-inventory](docs/media-inventory.md) | لائحة ملفات الميديا | Lists media files |
+| [multi-format](docs/multi-format.md) | نسخ لكل المنصات | Makes platform formats |
+| [delivery-check](docs/delivery-check.md) | فحص تسليم الزبون | Checks a client delivery |
+| [srt-repair](docs/srt-repair.md) | تصليح ملف الترجمة | Repairs subtitles |
 
 ## Workflows / سير العمل
 
