@@ -123,6 +123,9 @@
 | [folder-size-report](docs/folder-size-report.md) | شو آكل مساحة بالمجلد | Shows what takes up space |
 | [git-big-files](docs/git-big-files.md) | ملفات كبيرة بتاريخ git | Finds large files in git history |
 | [md-toc](docs/md-toc.md) | فهرس محتويات لملف Markdown | Table of contents for Markdown |
+| [csv-column-map](docs/csv-column-map.md) | تغيير أسماء وترتيب أعمدة CSV | Renames and reorders CSV columns |
+| [env-example-make](docs/env-example-make.md) | ملف .env.example بلا قيم | Makes a safe .env.example |
+| [frame-grab](docs/frame-grab.md) | صور ثابتة من الفيديو | Saves stills from a video |
 
 ## Workflows / سير العمل
 
