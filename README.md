@@ -102,6 +102,9 @@
 | [lower-third](docs/lower-third.md) | شريط اسم المتكلم | Name banner on a video |
 | [photo-watermark](docs/photo-watermark.md) | لوغو على مجلد صور | Watermarks a folder of photos |
 | [changelog-draft](docs/changelog-draft.md) | مسودة ملاحظات الإصدار | Drafts release notes from commits |
+| [email-suppression](docs/email-suppression.md) | شيل ملغي الاشتراك من القائمة | Removes unsubscribed addresses |
+| [expense-summary](docs/expense-summary.md) | ملخص المصاريف | Summarises expenses |
+| [todo-scan](docs/todo-scan.md) | ملاحظات TODO قبل التسليم | Lists leftover TODO notes |
 
 ## Workflows / سير العمل
 
