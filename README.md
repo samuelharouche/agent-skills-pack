@@ -93,6 +93,9 @@
 | [srt-join](docs/srt-join.md) | دمج ترجمة عدة مقاطع | Joins subtitles of joined clips |
 | [srt-chapter-suggest](docs/srt-chapter-suggest.md) | اقتراح فصول من الترجمة | Suggests chapters from subtitle pauses |
 | [progress-bar](docs/progress-bar.md) | شريط تقدم للفيديو | Burns in a progress bar |
+| [srt-vtt-convert](docs/srt-vtt-convert.md) | تحويل الترجمة بين SRT وVTT | Converts SRT and VTT subtitles |
+| [audio-extract](docs/audio-extract.md) | استخراج الصوت من الفيديو | Saves the sound of a video |
+| [csv-import-check](docs/csv-import-check.md) | فحص CSV قبل الاستيراد | Checks a CSV before import |
 
 ## Workflows / سير العمل
 
