@@ -108,6 +108,9 @@
 | [filler-finder](docs/filler-finder.md) | كشف كلمات الحشو | Finds filler words in captions |
 | [html-link-check](docs/html-link-check.md) | روابط الموقع المكسورة | Finds broken links in a static site |
 | [loudness-batch](docs/loudness-batch.md) | توحيد علو الصوت لمجلد | Levels the loudness of a folder |
+| [calendar-to-ics](docs/calendar-to-ics.md) | من جدول لملف تقويم | Turns a CSV into a calendar file |
+| [csv-to-vcard](docs/csv-to-vcard.md) | من CSV لجهات اتصال | Turns a CSV into phone contacts |
+| [version-check](docs/version-check.md) | تطابق رقم الإصدار | Checks version numbers agree |
 
 ## Workflows / سير العمل
 
