@@ -72,6 +72,9 @@
 | [secret-scan](docs/secret-scan.md) | فحص الأسرار بالمشروع | Finds secrets before sharing |
 | [clean-zip](docs/clean-zip.md) | zip نضيف للتسليم | Makes a clean delivery zip |
 | [batch-rename](docs/batch-rename.md) | إعادة تسمية الملفات | Renames files safely |
+| [csv-merge](docs/csv-merge.md) | دمج ملفات CSV | Merges CSV exports |
+| [number-gaps](docs/number-gaps.md) | أرقام الفواتير الناقصة | Finds gaps in numbering |
+| [folder-compare](docs/folder-compare.md) | فحص النسخة الاحتياطية | Verifies a folder copy |
 
 ## Workflows / سير العمل
 
