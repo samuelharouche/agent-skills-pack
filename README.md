@@ -141,6 +141,9 @@
 | [git-tracked-check](docs/git-tracked-check.md) | ملفات ما لازم تكون على git | Finds files that should not be in git |
 | [vcard-to-csv](docs/vcard-to-csv.md) | من جهات الاتصال لـ CSV | Turns vCard contacts into a CSV |
 | [git-work-summary](docs/git-work-summary.md) | ملخص شغل git للزبون | Summarises git work for a period |
+| [csv-group-total](docs/csv-group-total.md) | مجموع حسب المنتج أو الزبون | Totals a column per group |
+| [iban-check](docs/iban-check.md) | فحص أرقام IBAN | Checks IBANs before payment |
+| [free-slot-finder](docs/free-slot-finder.md) | إيجاد وقت فاضي للكل | Finds common free time |
 
 ## Workflows / سير العمل
 
