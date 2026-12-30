@@ -105,6 +105,9 @@
 | [email-suppression](docs/email-suppression.md) | شيل ملغي الاشتراك من القائمة | Removes unsubscribed addresses |
 | [expense-summary](docs/expense-summary.md) | ملخص المصاريف | Summarises expenses |
 | [todo-scan](docs/todo-scan.md) | ملاحظات TODO قبل التسليم | Lists leftover TODO notes |
+| [filler-finder](docs/filler-finder.md) | كشف كلمات الحشو | Finds filler words in captions |
+| [html-link-check](docs/html-link-check.md) | روابط الموقع المكسورة | Finds broken links in a static site |
+| [loudness-batch](docs/loudness-batch.md) | توحيد علو الصوت لمجلد | Levels the loudness of a folder |
 
 ## Workflows / سير العمل
 
