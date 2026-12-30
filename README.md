@@ -135,6 +135,9 @@
 | [list-compare](docs/list-compare.md) | مقارنة لائحتين | Compares two lists |
 | [json-to-csv](docs/json-to-csv.md) | من JSON لـ CSV | Turns JSON records into a CSV |
 | [readme-check](docs/readme-check.md) | فحص ملف README | Checks a README before publishing |
+| [booking-clash-check](docs/booking-clash-check.md) | كشف الحجز المزدوج | Finds double bookings |
+| [utm-build](docs/utm-build.md) | إضافة تتبع للحملات على الروابط | Adds campaign tags to links |
+| [svg-safety-check](docs/svg-safety-check.md) | فحص أمان ملفات SVG | Checks SVG files before use |
 
 ## Workflows / سير العمل
 
