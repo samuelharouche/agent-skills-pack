@@ -126,6 +126,9 @@
 | [csv-column-map](docs/csv-column-map.md) | تغيير أسماء وترتيب أعمدة CSV | Renames and reorders CSV columns |
 | [env-example-make](docs/env-example-make.md) | ملف .env.example بلا قيم | Makes a safe .env.example |
 | [frame-grab](docs/frame-grab.md) | صور ثابتة من الفيديو | Saves stills from a video |
+| [csv-date-fix](docs/csv-date-fix.md) | توحيد صيغ التواريخ | Unifies date formats in a CSV |
+| [phone-format](docs/phone-format.md) | توحيد أرقام الهواتف | Puts phone numbers in one form |
+| [license-header-check](docs/license-header-check.md) | ملفات ناقصها سطر الرخصة | Finds files missing a licence line |
 
 ## Workflows / سير العمل
 
