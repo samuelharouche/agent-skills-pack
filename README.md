@@ -171,6 +171,7 @@
 | [subtitle-delivery](docs/workflow-subtitle-delivery.md) | تسليم ملفات الترجمة | Subtitle delivery |
 | [shop-price-update](docs/workflow-shop-price-update.md) | تحديث أسعار المتجر | Shop price update |
 | [overdue-followup](docs/workflow-overdue-followup.md) | متابعة الفواتير المتأخرة | Overdue invoice follow-up |
+| [mailing-list-prep](docs/workflow-mailing-list-prep.md) | تجهيز لائحة الإرسال | Mailing list preparation |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
