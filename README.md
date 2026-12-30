@@ -156,6 +156,9 @@
 | [mojibake-fix](docs/mojibake-fix.md) | تصليح النص المخربط | Repairs garbled text |
 | [rtl-html-check](docs/rtl-html-check.md) | فحص اتجاه الصفحة العربية | Checks right-to-left pages |
 | [renewal-reminder](docs/renewal-reminder.md) | تذكير بالتجديدات | Upcoming renewals |
+| [hidden-char-check](docs/hidden-char-check.md) | كشف الأحرف المخفية | Finds hidden characters |
+| [quote-build](docs/quote-build.md) | مسودة عرض سعر | Drafts a price quote |
+| [cron-next](docs/cron-next.md) | مواعيد cron الجاية | Next cron runs |
 
 ## Workflows / سير العمل
 
