@@ -66,6 +66,9 @@
 | [multi-format](docs/multi-format.md) | نسخ لكل المنصات | Makes platform formats |
 | [delivery-check](docs/delivery-check.md) | فحص تسليم الزبون | Checks a client delivery |
 | [srt-repair](docs/srt-repair.md) | تصليح ملف الترجمة | Repairs subtitles |
+| [image-web](docs/image-web.md) | تجهيز الصور للويب | Prepares photos for the web |
+| [csv-diff](docs/csv-diff.md) | مقارنة لوائح CSV | Compares CSV exports |
+| [duplicate-files](docs/duplicate-files.md) | إيجاد الملفات المكررة | Finds duplicate files |
 
 ## Workflows / سير العمل
 
