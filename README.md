@@ -111,6 +111,9 @@
 | [calendar-to-ics](docs/calendar-to-ics.md) | من جدول لملف تقويم | Turns a CSV into a calendar file |
 | [csv-to-vcard](docs/csv-to-vcard.md) | من CSV لجهات اتصال | Turns a CSV into phone contacts |
 | [version-check](docs/version-check.md) | تطابق رقم الإصدار | Checks version numbers agree |
+| [price-update](docs/price-update.md) | تعديل أسعار المنتجات | Updates product prices by a percentage |
+| [ics-to-csv](docs/ics-to-csv.md) | من تقويم لجدول ساعات | Turns a calendar export into a table |
+| [stock-reorder](docs/stock-reorder.md) | منتجات لازم تنطلب | Lists products to reorder |
 
 ## Workflows / سير العمل
 
