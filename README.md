@@ -78,6 +78,9 @@
 | [cut-sections](docs/cut-sections.md) | قص الأغلاط من الفيديو | Cuts mistakes out of video |
 | [audiogram](docs/audiogram.md) | فيديو من تسجيل صوتي | Video from an audio clip |
 | [loudness-report](docs/loudness-report.md) | فحص صوت مجلد كامل | Checks loudness of a folder |
+| [srt-pair-check](docs/srt-pair-check.md) | مقارنة الترجمة مع الأصل | Checks a translation against the original subtitles |
+| [one-sided-audio](docs/one-sided-audio.md) | إصلاح الصوت بأذن وحدة | Fixes sound in one ear only |
+| [frame-rate-fix](docs/frame-rate-fix.md) | تثبيت معدل الفريمات | Fixes variable frame rate |
 
 ## Workflows / سير العمل
 
