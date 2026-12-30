@@ -138,6 +138,9 @@
 | [booking-clash-check](docs/booking-clash-check.md) | كشف الحجز المزدوج | Finds double bookings |
 | [utm-build](docs/utm-build.md) | إضافة تتبع للحملات على الروابط | Adds campaign tags to links |
 | [svg-safety-check](docs/svg-safety-check.md) | فحص أمان ملفات SVG | Checks SVG files before use |
+| [git-tracked-check](docs/git-tracked-check.md) | ملفات ما لازم تكون على git | Finds files that should not be in git |
+| [vcard-to-csv](docs/vcard-to-csv.md) | من جهات الاتصال لـ CSV | Turns vCard contacts into a CSV |
+| [git-work-summary](docs/git-work-summary.md) | ملخص شغل git للزبون | Summarises git work for a period |
 
 ## Workflows / سير العمل
 
