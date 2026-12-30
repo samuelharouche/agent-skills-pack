@@ -96,6 +96,9 @@
 | [srt-vtt-convert](docs/srt-vtt-convert.md) | تحويل الترجمة بين SRT وVTT | Converts SRT and VTT subtitles |
 | [audio-extract](docs/audio-extract.md) | استخراج الصوت من الفيديو | Saves the sound of a video |
 | [csv-import-check](docs/csv-import-check.md) | فحص CSV قبل الاستيراد | Checks a CSV before import |
+| [content-calendar-check](docs/content-calendar-check.md) | فحص جدول النشر | Checks a publishing calendar |
+| [overdue-invoices](docs/overdue-invoices.md) | الفواتير المتأخرة | Lists overdue invoices |
+| [timesheet-total](docs/timesheet-total.md) | جمع ساعات الشغل | Totals timesheet hours |
 
 ## Workflows / سير العمل
 
