@@ -147,6 +147,9 @@
 | [docx-send-check](docs/docx-send-check.md) | فحص ملف Word قبل الإرسال | Checks a Word file before sending |
 | [xlsx-send-check](docs/xlsx-send-check.md) | فحص ملف Excel قبل المشاركة | Checks a spreadsheet before sharing |
 | [pptx-send-check](docs/pptx-send-check.md) | فحص العرض قبل الإرسال | Checks a deck before sending |
+| [sitemap-check](docs/sitemap-check.md) | فحص خريطة الموقع | Checks a sitemap |
+| [working-days](docs/working-days.md) | حساب أيام العمل | Counts working days |
+| [margin-check](docs/margin-check.md) | فحص هامش الربح | Checks price margins |
 
 ## Workflows / سير العمل
 
