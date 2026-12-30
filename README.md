@@ -81,6 +81,9 @@
 | [srt-pair-check](docs/srt-pair-check.md) | مقارنة الترجمة مع الأصل | Checks a translation against the original subtitles |
 | [one-sided-audio](docs/one-sided-audio.md) | إصلاح الصوت بأذن وحدة | Fixes sound in one ear only |
 | [frame-rate-fix](docs/frame-rate-fix.md) | تثبيت معدل الفريمات | Fixes variable frame rate |
+| [srt-glossary-check](docs/srt-glossary-check.md) | توحيد الأسماء والمصطلحات بالترجمة | Keeps names and terms spelled right in captions |
+| [link-clean](docs/link-clean.md) | تنظيف الروابط من التتبع | Removes tracking from links |
+| [gif-preview](docs/gif-preview.md) | معاينة GIF من فيديو | Short GIF preview from a video |
 
 ## Workflows / سير العمل
 
