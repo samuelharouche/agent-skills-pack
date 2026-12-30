@@ -114,6 +114,9 @@
 | [price-update](docs/price-update.md) | تعديل أسعار المنتجات | Updates product prices by a percentage |
 | [ics-to-csv](docs/ics-to-csv.md) | من تقويم لجدول ساعات | Turns a calendar export into a table |
 | [stock-reorder](docs/stock-reorder.md) | منتجات لازم تنطلب | Lists products to reorder |
+| [i18n-check](docs/i18n-check.md) | فحص ملفات الترجمة للتطبيق | Checks app translation files |
+| [csv-split](docs/csv-split.md) | تقسيم CSV كبير | Splits a large CSV |
+| [photo-contact-sheet](docs/photo-contact-sheet.md) | لوحة صور مرقمة للاختيار | Numbered photo overview sheet |
 
 ## Workflows / سير العمل
 
