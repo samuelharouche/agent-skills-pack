@@ -90,6 +90,9 @@
 | [srt-script-match](docs/srt-script-match.md) | مطابقة الترجمة مع السكربت | Checks captions against the script |
 | [speaking-pace](docs/speaking-pace.md) | فحص سرعة الكلام | Finds too fast or slow speech |
 | [clip-specs-check](docs/clip-specs-check.md) | فحص توافق المقاطع قبل الدمج | Lists clips that differ before joining |
+| [srt-join](docs/srt-join.md) | دمج ترجمة عدة مقاطع | Joins subtitles of joined clips |
+| [srt-chapter-suggest](docs/srt-chapter-suggest.md) | اقتراح فصول من الترجمة | Suggests chapters from subtitle pauses |
+| [progress-bar](docs/progress-bar.md) | شريط تقدم للفيديو | Burns in a progress bar |
 
 ## Workflows / سير العمل
 
