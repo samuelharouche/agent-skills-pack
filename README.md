@@ -144,6 +144,9 @@
 | [csv-group-total](docs/csv-group-total.md) | مجموع حسب المنتج أو الزبون | Totals a column per group |
 | [iban-check](docs/iban-check.md) | فحص أرقام IBAN | Checks IBANs before payment |
 | [free-slot-finder](docs/free-slot-finder.md) | إيجاد وقت فاضي للكل | Finds common free time |
+| [docx-send-check](docs/docx-send-check.md) | فحص ملف Word قبل الإرسال | Checks a Word file before sending |
+| [xlsx-send-check](docs/xlsx-send-check.md) | فحص ملف Excel قبل المشاركة | Checks a spreadsheet before sharing |
+| [pptx-send-check](docs/pptx-send-check.md) | فحص العرض قبل الإرسال | Checks a deck before sending |
 
 ## Workflows / سير العمل
 
