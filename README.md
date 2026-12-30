@@ -150,6 +150,9 @@
 | [sitemap-check](docs/sitemap-check.md) | فحص خريطة الموقع | Checks a sitemap |
 | [working-days](docs/working-days.md) | حساب أيام العمل | Counts working days |
 | [margin-check](docs/margin-check.md) | فحص هامش الربح | Checks price margins |
+| [epub-check](docs/epub-check.md) | فحص بنية الكتاب الإلكتروني | Checks an EPUB |
+| [mailmerge-fill](docs/mailmerge-fill.md) | مسودات من قالب | Drafts from a template |
+| [pin-check](docs/pin-check.md) | فحص تثبيت النسخ | Checks pinned versions |
 
 ## Workflows / سير العمل
 
