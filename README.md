@@ -153,6 +153,9 @@
 | [epub-check](docs/epub-check.md) | فحص بنية الكتاب الإلكتروني | Checks an EPUB |
 | [mailmerge-fill](docs/mailmerge-fill.md) | مسودات من قالب | Drafts from a template |
 | [pin-check](docs/pin-check.md) | فحص تثبيت النسخ | Checks pinned versions |
+| [mojibake-fix](docs/mojibake-fix.md) | تصليح النص المخربط | Repairs garbled text |
+| [rtl-html-check](docs/rtl-html-check.md) | فحص اتجاه الصفحة العربية | Checks right-to-left pages |
+| [renewal-reminder](docs/renewal-reminder.md) | تذكير بالتجديدات | Upcoming renewals |
 
 ## Workflows / سير العمل
 
