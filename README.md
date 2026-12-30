@@ -168,6 +168,7 @@
 | [release-preflight](docs/workflow-release-preflight.md) | فحص ما قبل نشر المحتوى | Content pre-publish check |
 | [project-handover](docs/workflow-project-handover.md) | فحص قبل تسليم المشروع | Project handover check |
 | [long-to-shorts](docs/workflow-long-to-shorts.md) | من فيديو طويل لشورتس | Long video to shorts |
+| [subtitle-delivery](docs/workflow-subtitle-delivery.md) | تسليم ملفات الترجمة | Subtitle delivery |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
