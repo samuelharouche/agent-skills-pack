@@ -69,6 +69,9 @@
 | [image-web](docs/image-web.md) | تجهيز الصور للويب | Prepares photos for the web |
 | [csv-diff](docs/csv-diff.md) | مقارنة لوائح CSV | Compares CSV exports |
 | [duplicate-files](docs/duplicate-files.md) | إيجاد الملفات المكررة | Finds duplicate files |
+| [secret-scan](docs/secret-scan.md) | فحص الأسرار بالمشروع | Finds secrets before sharing |
+| [clean-zip](docs/clean-zip.md) | zip نضيف للتسليم | Makes a clean delivery zip |
+| [batch-rename](docs/batch-rename.md) | إعادة تسمية الملفات | Renames files safely |
 
 ## Workflows / سير العمل
 
