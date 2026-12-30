@@ -1,7 +1,7 @@
 # project-handover
 
-**عربي:** فحص مجلد مشروع قبل تسليمه لزبون. المهام: أسماء الملفات، الروابط، ملف البيئة، ملفات CSV وصفحات HTML.
+**عربي:** فحص المشروع قبل التسليم: مفاتيح مسرّبة، أسماء الملفات، روابط مكسورة، خلايا CSV الخطرة، تعليقات ومحتوى مخفي بملفات Office، نسخ المكتبات، والأحرف المخفية بالكود.
 
-**English:** Checks a project folder before handover: file names, links, env example, CSV and HTML files.
+**English:** Checks a project before handover: leaked keys, file names, broken links, risky CSV cells, comments and hidden content in Office files, unpinned dependencies and hidden characters in code.
 
-Skills used / السكيلز المستخدمة: [filename-portability](filename-portability.md), [md-link-check](md-link-check.md), [env-example-guard](env-example-guard.md), [csv-formula-guard](csv-formula-guard.md), [html-prepublish](html-prepublish.md)
+Skills used / السكيلز المستخدمة: [filename-portability](filename-portability.md), [md-link-check](md-link-check.md), [env-example-guard](env-example-guard.md), [csv-formula-guard](csv-formula-guard.md), [html-prepublish](html-prepublish.md), [secret-scan](secret-scan.md), [docx-send-check](docx-send-check.md), [xlsx-send-check](xlsx-send-check.md), [pptx-send-check](pptx-send-check.md), [pin-check](pin-check.md), [hidden-char-check](hidden-char-check.md)
