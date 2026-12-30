@@ -117,6 +117,9 @@
 | [i18n-check](docs/i18n-check.md) | فحص ملفات الترجمة للتطبيق | Checks app translation files |
 | [csv-split](docs/csv-split.md) | تقسيم CSV كبير | Splits a large CSV |
 | [photo-contact-sheet](docs/photo-contact-sheet.md) | لوحة صور مرقمة للاختيار | Numbered photo overview sheet |
+| [audio-join](docs/audio-join.md) | دمج مقاطع صوت بحلقة | Joins audio parts into an episode |
+| [podcast-feed-check](docs/podcast-feed-check.md) | فحص ملف RSS للبودكاست | Checks a podcast feed file |
+| [csv-anonymize](docs/csv-anonymize.md) | إخفاء البيانات الشخصية من CSV | Masks personal columns |
 
 ## Workflows / سير العمل
 
