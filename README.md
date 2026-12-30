@@ -129,6 +129,9 @@
 | [csv-date-fix](docs/csv-date-fix.md) | توحيد صيغ التواريخ | Unifies date formats in a CSV |
 | [phone-format](docs/phone-format.md) | توحيد أرقام الهواتف | Puts phone numbers in one form |
 | [license-header-check](docs/license-header-check.md) | ملفات ناقصها سطر الرخصة | Finds files missing a licence line |
+| [zip-inspect](docs/zip-inspect.md) | فحص ملف zip قبل فكه | Checks a zip before extracting |
+| [csv-profile](docs/csv-profile.md) | ملخص أعمدة CSV | Summarises CSV columns |
+| [csv-to-markdown](docs/csv-to-markdown.md) | من CSV لجدول Markdown | Turns a CSV into a Markdown table |
 
 ## Workflows / سير العمل
 
