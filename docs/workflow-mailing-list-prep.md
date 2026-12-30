@@ -1,0 +1,7 @@
+# mailing-list-prep
+
+**عربي:** من ملف جهات الاتصال للائحة إرسال جاهزة: بيشيل اللي ألغوا الاشتراك، وبيعرض العناوين الغلط والمكررة، وبيوحّد أرقام التلفون. ما بيبعت شي.
+
+**English:** From a contacts export to a send-ready list: unsubscribed addresses removed, bad and repeated ones listed, phone numbers in one form. Nothing is sent.
+
+Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [phone-format](phone-format.md), [email-suppression](email-suppression.md), [contact-dedupe](contact-dedupe.md), [csv-formula-guard](csv-formula-guard.md)
