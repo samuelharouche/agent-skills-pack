@@ -75,6 +75,9 @@
 | [csv-merge](docs/csv-merge.md) | دمج ملفات CSV | Merges CSV exports |
 | [number-gaps](docs/number-gaps.md) | أرقام الفواتير الناقصة | Finds gaps in numbering |
 | [folder-compare](docs/folder-compare.md) | فحص النسخة الاحتياطية | Verifies a folder copy |
+| [cut-sections](docs/cut-sections.md) | قص الأغلاط من الفيديو | Cuts mistakes out of video |
+| [audiogram](docs/audiogram.md) | فيديو من تسجيل صوتي | Video from an audio clip |
+| [loudness-report](docs/loudness-report.md) | فحص صوت مجلد كامل | Checks loudness of a folder |
 
 ## Workflows / سير العمل
 
