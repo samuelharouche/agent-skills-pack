@@ -132,6 +132,9 @@
 | [zip-inspect](docs/zip-inspect.md) | فحص ملف zip قبل فكه | Checks a zip before extracting |
 | [csv-profile](docs/csv-profile.md) | ملخص أعمدة CSV | Summarises CSV columns |
 | [csv-to-markdown](docs/csv-to-markdown.md) | من CSV لجدول Markdown | Turns a CSV into a Markdown table |
+| [list-compare](docs/list-compare.md) | مقارنة لائحتين | Compares two lists |
+| [json-to-csv](docs/json-to-csv.md) | من JSON لـ CSV | Turns JSON records into a CSV |
+| [readme-check](docs/readme-check.md) | فحص ملف README | Checks a README before publishing |
 
 ## Workflows / سير العمل
 
