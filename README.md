@@ -120,6 +120,9 @@
 | [audio-join](docs/audio-join.md) | دمج مقاطع صوت بحلقة | Joins audio parts into an episode |
 | [podcast-feed-check](docs/podcast-feed-check.md) | فحص ملف RSS للبودكاست | Checks a podcast feed file |
 | [csv-anonymize](docs/csv-anonymize.md) | إخفاء البيانات الشخصية من CSV | Masks personal columns |
+| [folder-size-report](docs/folder-size-report.md) | شو آكل مساحة بالمجلد | Shows what takes up space |
+| [git-big-files](docs/git-big-files.md) | ملفات كبيرة بتاريخ git | Finds large files in git history |
+| [md-toc](docs/md-toc.md) | فهرس محتويات لملف Markdown | Table of contents for Markdown |
 
 ## Workflows / سير العمل
 
