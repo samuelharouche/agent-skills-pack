@@ -99,6 +99,9 @@
 | [content-calendar-check](docs/content-calendar-check.md) | فحص جدول النشر | Checks a publishing calendar |
 | [overdue-invoices](docs/overdue-invoices.md) | الفواتير المتأخرة | Lists overdue invoices |
 | [timesheet-total](docs/timesheet-total.md) | جمع ساعات الشغل | Totals timesheet hours |
+| [lower-third](docs/lower-third.md) | شريط اسم المتكلم | Name banner on a video |
+| [photo-watermark](docs/photo-watermark.md) | لوغو على مجلد صور | Watermarks a folder of photos |
+| [changelog-draft](docs/changelog-draft.md) | مسودة ملاحظات الإصدار | Drafts release notes from commits |
 
 ## Workflows / سير العمل
 
