@@ -87,6 +87,9 @@
 | [black-bars-crop](docs/black-bars-crop.md) | قص الأشرطة السودا | Crops black bars |
 | [audio-fades](docs/audio-fades.md) | تلاشي ببداية ونهاية المقطع | Fades a clip in and out |
 | [credits-block](docs/credits-block.md) | نص الحقوق والمصادر | Credits text from the asset list |
+| [srt-script-match](docs/srt-script-match.md) | مطابقة الترجمة مع السكربت | Checks captions against the script |
+| [speaking-pace](docs/speaking-pace.md) | فحص سرعة الكلام | Finds too fast or slow speech |
+| [clip-specs-check](docs/clip-specs-check.md) | فحص توافق المقاطع قبل الدمج | Lists clips that differ before joining |
 
 ## Workflows / سير العمل
 
