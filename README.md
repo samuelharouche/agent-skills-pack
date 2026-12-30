@@ -170,6 +170,7 @@
 | [long-to-shorts](docs/workflow-long-to-shorts.md) | من فيديو طويل لشورتس | Long video to shorts |
 | [subtitle-delivery](docs/workflow-subtitle-delivery.md) | تسليم ملفات الترجمة | Subtitle delivery |
 | [shop-price-update](docs/workflow-shop-price-update.md) | تحديث أسعار المتجر | Shop price update |
+| [overdue-followup](docs/workflow-overdue-followup.md) | متابعة الفواتير المتأخرة | Overdue invoice follow-up |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
