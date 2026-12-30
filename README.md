@@ -84,6 +84,9 @@
 | [srt-glossary-check](docs/srt-glossary-check.md) | توحيد الأسماء والمصطلحات بالترجمة | Keeps names and terms spelled right in captions |
 | [link-clean](docs/link-clean.md) | تنظيف الروابط من التتبع | Removes tracking from links |
 | [gif-preview](docs/gif-preview.md) | معاينة GIF من فيديو | Short GIF preview from a video |
+| [black-bars-crop](docs/black-bars-crop.md) | قص الأشرطة السودا | Crops black bars |
+| [audio-fades](docs/audio-fades.md) | تلاشي ببداية ونهاية المقطع | Fades a clip in and out |
+| [credits-block](docs/credits-block.md) | نص الحقوق والمصادر | Credits text from the asset list |
 
 ## Workflows / سير العمل
 
