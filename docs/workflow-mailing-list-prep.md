@@ -1,8 +1,8 @@
 # mailing-list-prep
 
-**عربي:** من ملف جهات الاتصال للائحة إرسال جاهزة: بيشيل اللي ألغوا الاشتراك، وبيعرض العناوين الغلط والمكررة، وبيوحّد أرقام التلفون. ما بيبعت شي.
+**عربي:** من ملف جهات الاتصال (CSV أو Excel) للائحة إرسال جاهزة: بيشيل اللي ألغوا الاشتراك، وبيعرض العناوين الغلط والمكررة، وبيوحّد أرقام التلفون. ما بيبعت شي.
 
-**English:** From a contacts export to a send-ready list: unsubscribed addresses removed, bad and repeated ones listed, phone numbers in one form. Nothing is sent.
+**English:** From a CSV or Excel contacts export to a send-ready list: unsubscribed addresses removed, bad and repeated ones listed, phone numbers in one form. Nothing is sent.
 
 بيقبل أكتر من ملف إلغاء اشتراك أو عناوين مرتدّة، مهما كان اسم العمود.
 
