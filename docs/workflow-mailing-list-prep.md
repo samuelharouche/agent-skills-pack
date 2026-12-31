@@ -4,4 +4,8 @@
 
 **English:** From a contacts export to a send-ready list: unsubscribed addresses removed, bad and repeated ones listed, phone numbers in one form. Nothing is sent.
 
+بيقبل أكتر من ملف إلغاء اشتراك أو عناوين مرتدّة، مهما كان اسم العمود.
+
+Accepts several unsubscribe or bounce files, whatever their column is called.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [phone-format](phone-format.md), [email-suppression](email-suppression.md), [contact-dedupe](contact-dedupe.md), [csv-formula-guard](csv-formula-guard.md)

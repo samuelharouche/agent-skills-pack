@@ -6,4 +6,8 @@
 
 بيقدر يجهّز ملفات الإدخال الفاضية من المجلد. / It can prepare the input files from your folder.
 
+بيدوّر على الاقتباس بصفحة الويب المحفوظة متل ما هي. ملفات PDF لازم تنحفظ كنص.
+
+Finds quotes inside saved web pages; PDF sources must be saved as text.
+
 Skills used / السكيلز المستخدمة: [video-topic-dedupe](video-topic-dedupe.md), [claim-ledger](claim-ledger.md), [asset-license-ledger](asset-license-ledger.md), [youtube-metadata-check](youtube-metadata-check.md)
