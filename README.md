@@ -173,6 +173,7 @@
 | [overdue-followup](docs/workflow-overdue-followup.md) | متابعة الفواتير المتأخرة | Overdue invoice follow-up |
 | [mailing-list-prep](docs/workflow-mailing-list-prep.md) | تجهيز لائحة الإرسال | Mailing list preparation |
 | [repo-release-check](docs/workflow-repo-release-check.md) | فحص المستودع قبل الإصدار | Repository release check |
+| [pre-merge-check](docs/workflow-pre-merge-check.md) | فحص الفرع قبل الدمج | Pre-merge check |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
