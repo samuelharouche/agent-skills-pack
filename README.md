@@ -174,6 +174,7 @@
 | [mailing-list-prep](docs/workflow-mailing-list-prep.md) | تجهيز لائحة الإرسال | Mailing list preparation |
 | [repo-release-check](docs/workflow-repo-release-check.md) | فحص المستودع قبل الإصدار | Repository release check |
 | [pre-merge-check](docs/workflow-pre-merge-check.md) | فحص الفرع قبل الدمج | Pre-merge check |
+| [site-prepublish](docs/workflow-site-prepublish.md) | فحص الموقع قبل النشر | Website pre-publish check |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
