@@ -1,0 +1,7 @@
+# pre-merge-check
+
+**عربي:** فحص أولي للفرع قبل الدمج: بيدوّر بس بالسطور الجديدة عن كلمات سر ومفاتيح، وعلامات تعارض الدمج، ووقفات الـ debugger، واختبارات محصورة بواحد، وملفات ما بتنقرأ، وبيرتّب الملفات للمراجعة. مش بديل عن قراءة الكود ولا بيشغّل الاختبارات.
+
+**English:** A first check of a branch before merging: it looks only at added lines for passwords and keys, merge conflict markers, debugger stops, focused tests and files that do not parse, and orders the files for review. It does not replace reading the code and does not run tests.
+
+Skills used / السكيلز المستخدمة: [secret-scan](secret-scan.md)
