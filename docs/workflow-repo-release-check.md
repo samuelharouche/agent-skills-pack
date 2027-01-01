@@ -8,4 +8,8 @@
 
 It also flags a version number that is already tagged, and notes when there are no test files.
 
+بينبّه على ملفات أسرار (متل .env) انشالت بس لسا موجودة بتاريخ المستودع. بيشوف أسماء الملفات بس.
+
+Flags secret-type files (such as .env) that were removed but are still in the history. File names only.
+
 Skills used / السكيلز المستخدمة: [secret-scan](secret-scan.md), [git-tracked-check](git-tracked-check.md), [git-big-files](git-big-files.md), [version-check](version-check.md), [readme-check](readme-check.md), [todo-scan](todo-scan.md), [license-header-check](license-header-check.md), [changelog-draft](changelog-draft.md)
