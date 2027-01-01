@@ -12,4 +12,8 @@ Takes the supplier list as CSV or Excel, keeps your shop's own column names, and
 
 A Shopify product export is recognised by itself, and a compare-at price no longer above the price is flagged.
 
+سطر المجموع ما بيدخل ملف الرفع، وبينقال إنو انشال.
+
+Total lines are kept out of the import file, and the report says so.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [price-update](price-update.md), [margin-check](margin-check.md), [csv-formula-guard](csv-formula-guard.md), [csv-diff](csv-diff.md)
