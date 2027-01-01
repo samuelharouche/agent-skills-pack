@@ -4,6 +4,25 @@
 
 **English:** Skills for AI agents, in the SKILL.md format. This repository describes each skill and its tasks. The skill files themselves are not included.
 
+## Workflows / سير العمل
+
+| Workflow | شو بيعمل | What it does |
+|---|---|---|
+| [shop-price-update](docs/workflow-shop-price-update.md) | تحديث أسعار المتجر | Shop price update |
+| [mailing-list-prep](docs/workflow-mailing-list-prep.md) | تجهيز لائحة الإرسال | Mailing list preparation |
+| [overdue-followup](docs/workflow-overdue-followup.md) | متابعة الفواتير المتأخرة | Overdue invoice follow-up |
+| [subtitle-delivery](docs/workflow-subtitle-delivery.md) | تسليم ملفات الترجمة | Subtitle delivery |
+| [talk-to-short](docs/workflow-talk-to-short.md) | من فيديو حكي لشورت جاهز | Talking video to reviewed short |
+| [release-preflight](docs/workflow-release-preflight.md) | فحص ما قبل نشر المحتوى | Content pre-publish check |
+| [project-handover](docs/workflow-project-handover.md) | فحص قبل تسليم المشروع | Project handover check |
+| [long-to-shorts](docs/workflow-long-to-shorts.md) | من فيديو طويل لشورتس | Long video to shorts |
+| [repo-release-check](docs/workflow-repo-release-check.md) | فحص المستودع قبل الإصدار | Repository release check |
+| [pre-merge-check](docs/workflow-pre-merge-check.md) | فحص الفرع قبل الدمج | Pre-merge check |
+| [site-prepublish](docs/workflow-site-prepublish.md) | فحص الموقع قبل النشر | Website pre-publish check |
+| [bilingual-delivery](docs/workflow-bilingual-delivery.md) | تسليم ترجمة بلغتين | Two-language subtitle delivery |
+
+## Skills / السكيلز
+
 | Skill | شو بيعمل | What it does |
 |---|---|---|
 | [shorts-qa-gate](docs/shorts-qa-gate.md) | فحص الفيديو القصير قبل النشر | Checks a short video before publishing |
@@ -159,23 +178,6 @@
 | [hidden-char-check](docs/hidden-char-check.md) | كشف الأحرف المخفية | Finds hidden characters |
 | [quote-build](docs/quote-build.md) | مسودة عرض سعر | Drafts a price quote |
 | [cron-next](docs/cron-next.md) | مواعيد cron الجاية | Next cron runs |
-
-## Workflows / سير العمل
-
-| Workflow | شو بيعمل | What it does |
-|---|---|---|
-| [talk-to-short](docs/workflow-talk-to-short.md) | من فيديو حكي لشورت جاهز | Talking video to reviewed short |
-| [release-preflight](docs/workflow-release-preflight.md) | فحص ما قبل نشر المحتوى | Content pre-publish check |
-| [project-handover](docs/workflow-project-handover.md) | فحص قبل تسليم المشروع | Project handover check |
-| [long-to-shorts](docs/workflow-long-to-shorts.md) | من فيديو طويل لشورتس | Long video to shorts |
-| [subtitle-delivery](docs/workflow-subtitle-delivery.md) | تسليم ملفات الترجمة | Subtitle delivery |
-| [shop-price-update](docs/workflow-shop-price-update.md) | تحديث أسعار المتجر | Shop price update |
-| [overdue-followup](docs/workflow-overdue-followup.md) | متابعة الفواتير المتأخرة | Overdue invoice follow-up |
-| [mailing-list-prep](docs/workflow-mailing-list-prep.md) | تجهيز لائحة الإرسال | Mailing list preparation |
-| [repo-release-check](docs/workflow-repo-release-check.md) | فحص المستودع قبل الإصدار | Repository release check |
-| [pre-merge-check](docs/workflow-pre-merge-check.md) | فحص الفرع قبل الدمج | Pre-merge check |
-| [site-prepublish](docs/workflow-site-prepublish.md) | فحص الموقع قبل النشر | Website pre-publish check |
-| [bilingual-delivery](docs/workflow-bilingual-delivery.md) | تسليم ترجمة بلغتين | Two-language subtitle delivery |
 
 ## Rights / الحقوق
 [Third-party notices](THIRD_PARTY_NOTICES.md). No open-source licence is granted for this repository's own content.
