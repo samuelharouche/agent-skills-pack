@@ -8,4 +8,8 @@
 
 The report leads with problems and counts clean files in one line. Git history is not searched.
 
+وبيعرض الإعدادات اللي الكود بيقراها و .env.example ما بيذكرها.
+
+It also lists settings the code reads that .env.example does not name.
+
 Skills used / السكيلز المستخدمة: [filename-portability](filename-portability.md), [md-link-check](md-link-check.md), [env-example-guard](env-example-guard.md), [csv-formula-guard](csv-formula-guard.md), [html-prepublish](html-prepublish.md), [secret-scan](secret-scan.md), [docx-send-check](docx-send-check.md), [xlsx-send-check](xlsx-send-check.md), [pptx-send-check](pptx-send-check.md), [pin-check](pin-check.md), [hidden-char-check](hidden-char-check.md)

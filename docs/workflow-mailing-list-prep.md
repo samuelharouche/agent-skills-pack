@@ -8,4 +8,8 @@
 
 Accepts several unsubscribe or bounce files, whatever their column is called.
 
+ملف Google Contacts أو Outlook بيمشي متل ما هو، ومين لغى الاشتراك بأي عنوان من عناوينه بينشال.
+
+A Google Contacts or Outlook export works as it is, and unsubscribing any one of a person's addresses leaves them out.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [phone-format](phone-format.md), [email-suppression](email-suppression.md), [contact-dedupe](contact-dedupe.md), [csv-formula-guard](csv-formula-guard.md)
