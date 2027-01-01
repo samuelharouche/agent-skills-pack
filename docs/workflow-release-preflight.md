@@ -10,4 +10,8 @@
 
 Finds quotes inside saved web pages; PDF sources must be saved as text.
 
+قائمة مواضيع فاضية بتنكتب «ما انفحصت»، مو ناجحة.
+
+An empty topic list is reported as not checked, not passed.
+
 Skills used / السكيلز المستخدمة: [video-topic-dedupe](video-topic-dedupe.md), [claim-ledger](claim-ledger.md), [asset-license-ledger](asset-license-ledger.md), [youtube-metadata-check](youtube-metadata-check.md)
