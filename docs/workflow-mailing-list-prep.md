@@ -12,4 +12,8 @@ Accepts several unsubscribe or bounce files, whatever their column is called.
 
 A Google Contacts or Outlook export works as it is, and unsubscribing any one of a person's addresses leaves them out.
 
+العنوان الفاضي أو المكسور ما بيدخل لائحة الإرسال، وبينحفظ بملف لحاله لتصلّحه.
+
+Empty or broken addresses are kept out of the send list and saved in a separate file to fix.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [phone-format](phone-format.md), [email-suppression](email-suppression.md), [contact-dedupe](contact-dedupe.md), [csv-formula-guard](csv-formula-guard.md)
