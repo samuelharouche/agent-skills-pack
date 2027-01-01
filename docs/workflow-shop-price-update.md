@@ -16,4 +16,14 @@ A Shopify product export is recognised by itself, and a compare-at price no long
 
 Total lines are kept out of the import file, and the report says so.
 
+## شو ما بيعمل / What it will not do
+
+ما بيرفع شي على المتجر وما بيعدّل ملفك. ما بيحوّل عملات، وما بيطبّق تكلفة على كود مكتوب بشكل مختلف. إذا في هامش ربح واطي بتطلع مسودة للمراجعة، مو ملف جاهز.
+
+Uploads nothing and leaves your file unchanged. Converts no currency and applies no cost to a code written differently. A low margin gives a draft to review, not a ready file.
+
+**التجربة:** اختبارات آلية وتجربة وحدة على بيانات مصنوعة. لسا ما انجرّب على ملف حقيقي من زبون.
+
+**Tested:** automated tests and one trial run on made-up data. Not yet tried on a real customer's file.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [price-update](price-update.md), [margin-check](margin-check.md), [csv-formula-guard](csv-formula-guard.md), [csv-diff](csv-diff.md)

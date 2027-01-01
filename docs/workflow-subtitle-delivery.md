@@ -8,4 +8,14 @@
 
 The draft can be SRT or VTT.
 
+## شو ما بيعمل / What it will not do
+
+ما بيترجم وما بيبعت شي، وملفك الأصلي ما بيتغيّر. الكلام ما بيتغيّر إلا تصليح الحروف المخربطة وقائمة الأسماء يلي بتعطيه ياها. وما بيقدر يتأكد إنو الكلام مطابق للصوت.
+
+Does not translate or send, and leaves your file unchanged. Words change only to repair garbled letters and by the spelling list you give. It cannot check that the words match the sound.
+
+**التجربة:** اختبارات آلية وتجربة وحدة على بيانات مصنوعة. لسا ما انجرّب على ملف حقيقي من زبون.
+
+**Tested:** automated tests and one trial run on made-up data. Not yet tried on a real customer's file.
+
 Skills used / السكيلز المستخدمة: [mojibake-fix](mojibake-fix.md), [srt-repair](srt-repair.md), [srt-glossary-check](srt-glossary-check.md), [srt-caption-check](srt-caption-check.md), [srt-script-match](srt-script-match.md), [srt-vtt-convert](srt-vtt-convert.md), [srt-transcript](srt-transcript.md)

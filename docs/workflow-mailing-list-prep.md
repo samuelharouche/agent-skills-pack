@@ -16,4 +16,14 @@ A Google Contacts or Outlook export works as it is, and unsubscribing any one of
 
 Empty or broken addresses are kept out of the send list and saved in a separate file to fix.
 
+## شو ما بيعمل / What it will not do
+
+ما بيبعت شي وما بيصلّح عنوان من عندو، والعناوين يلي فيها غلط إملائي بالدومين بيعرضها بس. وما بيعرف إذا الشخص وافق يوصلو منك.
+
+Sends nothing and corrects no address on its own; mistyped mail domains are only listed. It cannot tell whether a person agreed to hear from you.
+
+**التجربة:** اختبارات آلية وتجربة وحدة على بيانات مصنوعة. لسا ما انجرّب على ملف حقيقي من زبون.
+
+**Tested:** automated tests and one trial run on made-up data. Not yet tried on a real customer's file.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [phone-format](phone-format.md), [email-suppression](email-suppression.md), [contact-dedupe](contact-dedupe.md), [csv-formula-guard](csv-formula-guard.md)
