@@ -26,4 +26,8 @@ Uploads nothing and leaves your file unchanged. Converts no currency and applies
 
 **Tested:** automated tests and one trial run on made-up data. Not yet tried on a real customer's file.
 
+لائحة أسعارك ممكن تكون كمان ملف Excel، وملف الرفع بيطلع CSV.
+
+Your price list can be an Excel file too; the import file is CSV.
+
 Skills used / السكيلز المستخدمة: [csv-import-check](csv-import-check.md), [price-update](price-update.md), [margin-check](margin-check.md), [csv-formula-guard](csv-formula-guard.md), [csv-diff](csv-diff.md)
