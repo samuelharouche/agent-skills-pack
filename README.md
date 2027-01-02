@@ -20,6 +20,7 @@
 | [pre-merge-check](docs/workflow-pre-merge-check.md) | فحص الفرع قبل الدمج | Pre-merge check |
 | [site-prepublish](docs/workflow-site-prepublish.md) | فحص الموقع قبل النشر | Website pre-publish check |
 | [bilingual-delivery](docs/workflow-bilingual-delivery.md) | تسليم ترجمة بلغتين | Two-language subtitle delivery |
+| [podcast-episode](docs/workflow-podcast-episode.md) | تجهيز حلقة بودكاست | Podcast episode preparation |
 
 ## Skills / السكيلز
 
